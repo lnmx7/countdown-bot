@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/countdown-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/countdown_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Slash Commands` `Countdown` `Events` `Timestamps` `Scheduler`
 
 ## 🚀 Setup
